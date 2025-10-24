@@ -1,0 +1,16 @@
+/*
+ * public - across project
+ * private- within the class
+ * protected- within the scope(package)
+ * default- within the scope(package)
+ */
+/*
+ * 3types - local,static,instance
+ * local - declares in method,constructor,or block (stack memory) no default values and no access modifiers 
+ * instance - inside class but not inside method,constructor,
+ * or block.(heap memory)Should initiate object,cannot call in static
+ * for instance variables default values will be given by jvm only when we create an object inside static
+ * Static variables associated with class
+ * all constants are marked as static like company name for all employees in the company so use final keyword
+ * memory allocates at on time and its shared whenever overridden
+ */
